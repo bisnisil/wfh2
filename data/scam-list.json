@@ -1,0 +1,802 @@
+[
+  {
+    "id": "scam-0001",
+    "name": "Suspicious Trader",
+    "wallet": "0x271f75c89b59337884f19ade554571ba81063e9a",
+    "reportedDate": "2024-09-11",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0002",
+    "name": "Fake Project Admin",
+    "wallet": "0x7c2e6aebc8089b4d740416746166948142aec7b3",
+    "reportedDate": "2024-03-29",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0003",
+    "name": "Suspicious Trader",
+    "wallet": "0x258e3207e9c03dbd660e7c32d7875445dea3e441",
+    "reportedDate": "2024-05-09",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0004",
+    "name": "Fake Escrow Service",
+    "wallet": "0x476d6d1bf36c89afdfe9ec2ac339fabe1e9abd42",
+    "reportedDate": "2024-09-02",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0005",
+    "name": "Fake Project Admin",
+    "wallet": "0x632cc7f6be91069618bc006fbaea4938bf932514",
+    "reportedDate": "2025-06-24",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0006",
+    "name": "Example Scammer Alias",
+    "wallet": "0xc7a38951d6d414d930b6509740e988941d6156ab",
+    "reportedDate": "2025-02-17",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0007",
+    "name": "Suspicious Trader",
+    "wallet": "0xe66a838811f5ef8b310ecec0f2b219659971f74e",
+    "reportedDate": "2024-05-26",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0008",
+    "name": "Example Scammer Alias",
+    "wallet": "0x6a6eb0bed67b883fa3a3f296620b6c1c974cffec",
+    "reportedDate": "2025-09-02",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0009",
+    "name": "Fake Escrow Service",
+    "wallet": "0x83e8006a219f86bca3f32efc3c96192b45806d58",
+    "reportedDate": "2025-10-23",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0010",
+    "name": "Fake Escrow Service",
+    "wallet": "0xbb47f7411753c59d6ab76e8e42cacc16ed8f129a",
+    "reportedDate": "2024-05-29",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0011",
+    "name": "Suspicious Trader",
+    "wallet": "0xf809523534ba32fb71abb309c72c2e423a4987b7",
+    "reportedDate": "2025-09-28",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0012",
+    "name": "Fake Escrow Service",
+    "wallet": "0x34b765a297b6934d4fc535e8d53e70075a610266",
+    "reportedDate": "2024-09-08",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0013",
+    "name": "Unreliable Actor",
+    "wallet": "0xa5c76483bcc45424c90a08d4bd372951d5c67b6c",
+    "reportedDate": "2025-05-19",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0014",
+    "name": "Pump and Dump Group",
+    "wallet": "0xe620aa8aa59d1b3b9f2c7d0b9f8958c445f014a8",
+    "reportedDate": "2024-02-03",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0015",
+    "name": "Example Scammer Alias",
+    "wallet": "0x385d152aadc6ff8367af203db266f0787758a529",
+    "reportedDate": "2025-03-06",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0016",
+    "name": "Example Scammer Alias",
+    "wallet": "0x9989e4722b9478c6bcfb3ba3719186e36aec68ed",
+    "reportedDate": "2025-03-17",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0017",
+    "name": "Pump and Dump Group",
+    "wallet": "0xa4301e64c5b923713dada2b5fa616fc3f69028c8",
+    "reportedDate": "2024-10-22",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0018",
+    "name": "Fake Escrow Service",
+    "wallet": "0xb96646d03ff417718d40d47ac05ac04db0f064fb",
+    "reportedDate": "2025-07-28",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0019",
+    "name": "Unreliable Actor",
+    "wallet": "0xcff0e5a30989bd2c9d9b00b23d226558d9c7ea9b",
+    "reportedDate": "2024-07-14",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0020",
+    "name": "Fake Escrow Service",
+    "wallet": "0x7e2dda15158030663ce3aaecf20f99b59bd6a629",
+    "reportedDate": "2025-02-03",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0021",
+    "name": "Unreliable Actor",
+    "wallet": "0xe77102edddb166d48fffcb1df19dea9d1076a93d",
+    "reportedDate": "2024-11-11",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0022",
+    "name": "Unreliable Actor",
+    "wallet": "0x507a879e1b9a20056e09d939e8e9661f142c9d1b",
+    "reportedDate": "2025-04-22",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0023",
+    "name": "Fake Escrow Service",
+    "wallet": "0xe17a5b69f2cb5d056037f399b8a1dc28ae0f7a1b",
+    "reportedDate": "2025-05-20",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0024",
+    "name": "Suspicious Trader",
+    "wallet": "0x967e864443d1d07e9b12a391fd7e65b6631de3a9",
+    "reportedDate": "2024-09-01",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0025",
+    "name": "Pump and Dump Group",
+    "wallet": "0x8c91dcc31f5b62be3a90b0ddeb53f2a7ee4a4ec5",
+    "reportedDate": "2024-06-10",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0026",
+    "name": "Suspicious Trader",
+    "wallet": "0xc8e774bc2d295dc052a88c15e3caeab54e7e81b4",
+    "reportedDate": "2024-06-08",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0027",
+    "name": "Unreliable Actor",
+    "wallet": "0xdf6bf52b21f137632f0f659e02d2a14bc3d003d6",
+    "reportedDate": "2025-08-29",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0028",
+    "name": "Fake Escrow Service",
+    "wallet": "0x6a672453c3262a0a0d0cfb82499a82626173ed45",
+    "reportedDate": "2025-10-20",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0029",
+    "name": "Fake Escrow Service",
+    "wallet": "0xd4ee4c10cf7e2a448fcc914ce33bca2433557c64",
+    "reportedDate": "2024-02-01",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0030",
+    "name": "Fake Project Admin",
+    "wallet": "0x8bf19836b4e17f3178140330a78a206b64bf90e3",
+    "reportedDate": "2024-06-29",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0031",
+    "name": "Fake Project Admin",
+    "wallet": "0x6aad2895e5c9e1df368b9bbfc45281d7cc8290cd",
+    "reportedDate": "2024-05-19",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0032",
+    "name": "Fake Escrow Service",
+    "wallet": "0x49e934ca82bbe14aa22310878225d480f5729cd3",
+    "reportedDate": "2024-08-08",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0033",
+    "name": "Unreliable Actor",
+    "wallet": "0x9d751d81c42fdf147a4eed617459151281530c9f",
+    "reportedDate": "2025-09-09",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0034",
+    "name": "Impersonator",
+    "wallet": "0x07b5457f4caaeecf226e05c3f7a3f9ef091c6a69",
+    "reportedDate": "2025-08-15",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0035",
+    "name": "Fake Escrow Service",
+    "wallet": "0xc9b48c2db5472d413c8a6a24aa2052f3171f026c",
+    "reportedDate": "2025-10-28",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0036",
+    "name": "Fake Escrow Service",
+    "wallet": "0xdacd68ad6d118aba6e471315e5b437e79a657efa",
+    "reportedDate": "2024-06-02",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0037",
+    "name": "Fake Escrow Service",
+    "wallet": "0xf6ef4e70129d37c378a25d90461c4b149218978e",
+    "reportedDate": "2024-04-29",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0038",
+    "name": "Fake Escrow Service",
+    "wallet": "0x54be1eb8cdb45b7e0de385a181421d11db5f2b46",
+    "reportedDate": "2025-07-19",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0039",
+    "name": "Unreliable Actor",
+    "wallet": "0xf410bc438f78b963f953953e966c5dca32c48d51",
+    "reportedDate": "2025-10-01",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0040",
+    "name": "Fake Project Admin",
+    "wallet": "0xca0ced0831d13395e879cf7c1f94885a9312ca63",
+    "reportedDate": "2025-10-07",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0041",
+    "name": "Example Scammer Alias",
+    "wallet": "0x7d43184ab682122111704ff39b5990f51def7377",
+    "reportedDate": "2024-12-08",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0042",
+    "name": "Impersonator",
+    "wallet": "0x9b64815252ba8844dfdcec9ccdb19c32db891056",
+    "reportedDate": "2025-06-13",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0043",
+    "name": "Unreliable Actor",
+    "wallet": "0x1ca79f5309793e8dc21055209131500eedc4c662",
+    "reportedDate": "2025-05-23",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0044",
+    "name": "Pump and Dump Group",
+    "wallet": "0xc038addc9cc4454e2eed60e1b443a5fd17fccdc8",
+    "reportedDate": "2024-12-13",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0045",
+    "name": "Pump and Dump Group",
+    "wallet": "0x0c45ce4dbf2725992322e9da54f969458c7fabee",
+    "reportedDate": "2025-07-09",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0046",
+    "name": "Example Scammer Alias",
+    "wallet": "0x22255ad4a16483786d33555043aaa00567430ea0",
+    "reportedDate": "2024-09-22",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0047",
+    "name": "Example Scammer Alias",
+    "wallet": "0x1010a7412d057f24b06cd6b8ebe7f76ca479973b",
+    "reportedDate": "2025-10-27",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0048",
+    "name": "Fake Project Admin",
+    "wallet": "0xcf9d26a11b2d12231b02ad7b4ade38ae80991a75",
+    "reportedDate": "2025-01-05",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0049",
+    "name": "Unreliable Actor",
+    "wallet": "0xf772bf2f18d67da5ee21821476d36a6844fb267b",
+    "reportedDate": "2025-09-02",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0050",
+    "name": "Fake Project Admin",
+    "wallet": "0x41af8d158bc1d91a9b25f076717aba1f14e781d6",
+    "reportedDate": "2024-03-26",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0051",
+    "name": "Fake Escrow Service",
+    "wallet": "0xc03d4eaca8d21208ccda1610125ee2b72a444e04",
+    "reportedDate": "2024-01-05",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0052",
+    "name": "Suspicious Trader",
+    "wallet": "0x82d898aa097c5266885748e141ace7a09315732c",
+    "reportedDate": "2024-10-15",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0053",
+    "name": "Example Scammer Alias",
+    "wallet": "0x1eb158fabf2533f433fa81adda7a5e02a8ddebff",
+    "reportedDate": "2024-09-07",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0054",
+    "name": "Impersonator",
+    "wallet": "0x46c0ea84a6f5d0aa65034853555f1276bcebe38b",
+    "reportedDate": "2025-07-26",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0055",
+    "name": "Example Scammer Alias",
+    "wallet": "0x88e293b41b0338fa9de247b561f7d076cdc671e0",
+    "reportedDate": "2025-02-24",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0056",
+    "name": "Suspicious Trader",
+    "wallet": "0x373c1fa7bb3abc78ce8ea2fd66754ff9b8a6877e",
+    "reportedDate": "2024-04-06",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0057",
+    "name": "Example Scammer Alias",
+    "wallet": "0xe418e0747d3e4c21a7c22626ba170bde95479834",
+    "reportedDate": "2025-09-29",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0058",
+    "name": "Impersonator",
+    "wallet": "0xa633b94107de50429110226c79c5caaccbeda754",
+    "reportedDate": "2025-08-29",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0059",
+    "name": "Fake Project Admin",
+    "wallet": "0x5fb33e6c5bb893827cfd38283943a807cfdefe62",
+    "reportedDate": "2024-10-25",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0060",
+    "name": "Fake Project Admin",
+    "wallet": "0xbb471525a1ce3ed0a625910393660cc2097d236a",
+    "reportedDate": "2024-11-21",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0061",
+    "name": "Unreliable Actor",
+    "wallet": "0xaa1642eec720d5e5794dc8cf144ff3c02b8b6e0c",
+    "reportedDate": "2024-03-30",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0062",
+    "name": "Unreliable Actor",
+    "wallet": "0x5a17e4438b0becd150e8dfbbe3732d96976ae707",
+    "reportedDate": "2024-09-18",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0063",
+    "name": "Suspicious Trader",
+    "wallet": "0x11a63deeef25795a9e47c6bf2a1eddf526f94c5f",
+    "reportedDate": "2024-01-08",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0064",
+    "name": "Impersonator",
+    "wallet": "0x8c36c84fdb4a07772c2543cc2ff0f277b57c6c06",
+    "reportedDate": "2025-08-04",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0065",
+    "name": "Unreliable Actor",
+    "wallet": "0x81b667058b57fd640b5374ac03f2fa0ed6163536",
+    "reportedDate": "2024-11-19",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0066",
+    "name": "Example Scammer Alias",
+    "wallet": "0x555783cacfa413eda49811cda5f9731100f66503",
+    "reportedDate": "2024-10-25",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0067",
+    "name": "Impersonator",
+    "wallet": "0xab36c7d4a36932a90136eb3ad92de0b9d992399d",
+    "reportedDate": "2025-02-10",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0068",
+    "name": "Pump and Dump Group",
+    "wallet": "0xef85268e78a38cbb3c167daa559c69fd6b54b92c",
+    "reportedDate": "2025-05-11",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0069",
+    "name": "Suspicious Trader",
+    "wallet": "0xb0660588c9475dd4d18369ddf3829d9ce6ac147e",
+    "reportedDate": "2025-08-02",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0070",
+    "name": "Fake Project Admin",
+    "wallet": "0xbb2eb2265e12e857aaae648fe9303cb43231bc4a",
+    "reportedDate": "2024-06-06",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0071",
+    "name": "Fake Project Admin",
+    "wallet": "0xcbc3bc114c1ca340d5523b3a34f7971929be9932",
+    "reportedDate": "2025-04-09",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0072",
+    "name": "Unreliable Actor",
+    "wallet": "0xf2ac1cddd6c65fcbc74aea960c4b15aad6322ae1",
+    "reportedDate": "2025-07-20",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0073",
+    "name": "Unreliable Actor",
+    "wallet": "0x4a3656ab217983b636df9269c349b19e49e43224",
+    "reportedDate": "2024-05-12",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0074",
+    "name": "Unreliable Actor",
+    "wallet": "0x5ce8fef67df3f85891548e4e56c643a2b7fd4ece",
+    "reportedDate": "2024-05-02",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0075",
+    "name": "Impersonator",
+    "wallet": "0xe101c823b399821073bbbde410f510dafe1f45a5",
+    "reportedDate": "2025-02-09",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0076",
+    "name": "Suspicious Trader",
+    "wallet": "0x0c736f2d2baa0ae8d61aed095b83c1558cd6ffa1",
+    "reportedDate": "2024-04-01",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0077",
+    "name": "Suspicious Trader",
+    "wallet": "0x33c261fce69a40709f63934e7fbe72e8d887597a",
+    "reportedDate": "2024-07-03",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0078",
+    "name": "Fake Escrow Service",
+    "wallet": "0x01e6a5547ebdfb098192d3e1db32b251b397b7dd",
+    "reportedDate": "2024-07-10",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0079",
+    "name": "Suspicious Trader",
+    "wallet": "0xa48756c6aad14adf5b924fe4c01324720ddbd4ae",
+    "reportedDate": "2024-09-23",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0080",
+    "name": "Example Scammer Alias",
+    "wallet": "0xf2241c387b7ff955f89fd17aa11f1b4cd78a1bbb",
+    "reportedDate": "2024-04-17",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0081",
+    "name": "Example Scammer Alias",
+    "wallet": "0xed3d214624943e7c394108f0fd2f9c22a467b012",
+    "reportedDate": "2025-04-14",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0082",
+    "name": "Fake Project Admin",
+    "wallet": "0x8412d27b8be64e013f56e702b9d96e461f0b3cf5",
+    "reportedDate": "2024-09-22",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0083",
+    "name": "Fake Project Admin",
+    "wallet": "0xafa134746115c15638e60d085c26389ec6a4404d",
+    "reportedDate": "2024-04-27",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0084",
+    "name": "Fake Project Admin",
+    "wallet": "0xb52db4fd5d09c60667d67a2283c04ca3aadeec52",
+    "reportedDate": "2024-09-13",
+    "reason": "Created fake token sale site",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0085",
+    "name": "Example Scammer Alias",
+    "wallet": "0x1cf94c801d62bd85b379e5794b4395ed967c9810",
+    "reportedDate": "2025-04-07",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0086",
+    "name": "Impersonator",
+    "wallet": "0x64791a8f66f6ea986a278fff7f31598db05d1709",
+    "reportedDate": "2025-02-19",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0087",
+    "name": "Impersonator",
+    "wallet": "0xae38949bd35a369d5824158ed3dda24f0d02eda5",
+    "reportedDate": "2024-02-29",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0088",
+    "name": "Unreliable Actor",
+    "wallet": "0x69c0e0f58ba21e8192a5c30dbcdf60512690d44d",
+    "reportedDate": "2024-09-15",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0089",
+    "name": "Example Scammer Alias",
+    "wallet": "0x0c3835d0fa158da1f916ca909f3fbb51edecaa35",
+    "reportedDate": "2024-03-17",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0090",
+    "name": "Impersonator",
+    "wallet": "0x89bb21171881c56f916dd1d53d088a575b7cf40b",
+    "reportedDate": "2024-09-21",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0091",
+    "name": "Unreliable Actor",
+    "wallet": "0xaf1bbef58b8c4b3910b4c0237cc159703fb8f4a7",
+    "reportedDate": "2024-06-15",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0092",
+    "name": "Example Scammer Alias",
+    "wallet": "0xf4ec3294d6d2b0e61b06fd618d259f89068c2227",
+    "reportedDate": "2024-06-26",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0093",
+    "name": "Impersonator",
+    "wallet": "0xcb96dac90e5be09a4c0a854da47eef1b244f3d2b",
+    "reportedDate": "2024-02-07",
+    "reason": "Pretending to be verified OTC agent",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0094",
+    "name": "Suspicious Trader",
+    "wallet": "0x4e072907c383c820dbeeef68424928681cff12dc",
+    "reportedDate": "2025-09-08",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0095",
+    "name": "Fake Escrow Service",
+    "wallet": "0xea5ec6f08f8762ea525c95b841dfa8a4e527ce1e",
+    "reportedDate": "2025-10-30",
+    "reason": "Collected deposits and disappeared",
+    "severity": "critical"
+  },
+  {
+    "id": "scam-0096",
+    "name": "Example Scammer Alias",
+    "wallet": "0xb905c89baf0b6fe7bfcdb3d4c110afbaf4750937",
+    "reportedDate": "2024-12-08",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0097",
+    "name": "Example Scammer Alias",
+    "wallet": "0x56d300184d3741b30ef603f827dc0126cd7b65cb",
+    "reportedDate": "2024-08-29",
+    "reason": "Scam report - false transaction",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0098",
+    "name": "Pump and Dump Group",
+    "wallet": "0x848fb117a49d4ed672c209f61f0624cc9111e485",
+    "reportedDate": "2025-10-01",
+    "reason": "Manipulated small-cap token prices",
+    "severity": "high"
+  },
+  {
+    "id": "scam-0099",
+    "name": "Unreliable Actor",
+    "wallet": "0xad8f409be35a5181781e096dbad0b77768ed4fa8",
+    "reportedDate": "2025-03-10",
+    "reason": "Multiple failed transactions without resolution",
+    "severity": "medium"
+  },
+  {
+    "id": "scam-0100",
+    "name": "Suspicious Trader",
+    "wallet": "0xb9347fb0d20f3c2d83a86b32620fb2e1131e7565",
+    "reportedDate": "2025-01-30",
+    "reason": "Escrow fund misappropriation",
+    "severity": "high"
+  }
+]

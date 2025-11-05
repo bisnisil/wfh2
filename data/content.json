@@ -1,0 +1,117 @@
+{
+  "hero": {
+    "title": "Trade Securely. Trade with Confidence.",
+    "subtitle": "Open OTC is a trust-friendly, community-driven escrow service presented by Airdrop WFH. We hold funds securely and release them only when both parties meet agreed conditions.",
+    "ctaPrimary": "Start Secure Trade",
+    "ctaSecondary": "Visit Airdrop WFH"
+  },
+  "features": {
+    "title": "Why Choose Open OTC",
+    "subtitle": "Escrow reimagined for the crypto era—transparent, accessible, and designed for peer-to-peer traders",
+    "items": [
+      {
+        "title": "Decentralized Escrow Model",
+        "description": "Break free from centralized intermediaries. Open OTC's community-powered escrow means any verified user can become an agent, creating a permissionless ecosystem where reputation matters more than bureaucracy."
+      },
+      {
+        "title": "Blockchain-Verified Transparency",
+        "description": "Every transaction is verifiable on-chain. No black boxes, no private gatekeeping—full transaction history and verified ratings are publicly auditable, giving you complete visibility into every trade."
+      },
+      {
+        "title": "Universal Payment Flexibility",
+        "description": "Trade how you want. Accept crypto, stablecoins, bank transfers, or hybrid arrangements. Open OTC adapts to your needs, not the other way around—no payment method restrictions, no compromises."
+      },
+      {
+        "title": "Speed Without Sacrifice",
+        "description": "Most transactions complete within 24 hours without cutting corners on security. Our streamlined process eliminates unnecessary delays while maintaining the verification standards that protect your assets."
+      },
+      {
+        "title": "Truly Zero Hidden Costs",
+        "description": "Competitive, transparent pricing with zero surprises. Every fee is displayed upfront, and there are no surprise charges, tier requirements, or hidden minimums—you know exactly what you're paying."
+      },
+      {
+        "title": "Built by the Community, for the Community",
+        "description": "Open OTC evolves based on trader feedback. Our development roadmap is shaped by real users, not corporate agendas. When users thrive, Open OTC thrives."
+      }
+    ]
+  },
+  "trust": {
+    "title": "Our Trust & Commitment",
+    "intro": "Trust isn't claimed—it's demonstrated through consistent action. We've built Open OTC on principles of human accountability, unwavering transparency, and genuine care for trader protection.",
+    "bullets": [
+      "Human Verification in Every Step: Real people review disputes and transactions, not algorithms. We believe your safety deserves thoughtful judgment, not automation.",
+      "Public Accountability: Our processes, decisions, and policies are open to scrutiny. We invite the community to challenge us and hold us to the standards we set.",
+      "Community Safeguards: Together, we maintain a public scam database and reputation system. Every trader contributes to making the ecosystem safer for everyone.",
+      "Protection Over Profit: We prioritize user safety over transaction volume. If something threatens trader security, we address it—regardless of short-term revenue impact.",
+      "Empower Through Knowledge: We educate rather than gatekeep. Free resources, guides, and verification tools help you trade with confidence and make informed decisions.",
+      "Honest About Limitations: We don't claim to be perfect. We're transparent about our processes, acknowledge when issues arise, and commit to continuous improvement."
+    ],
+    "ctaJoin": "Join the Community",
+    "ctaLearn": "Learn How It Works"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "A simple 5-step process for secure transactions",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Agreement",
+        "description": "Buyer and seller agree to trade terms and fees."
+      },
+      {
+        "number": 2,
+        "title": "Deposit",
+        "description": "Buyer deposits funds into Open OTC escrow."
+      },
+      {
+        "number": 3,
+        "title": "Verification",
+        "description": "Parties confirm assets and compliance with agreed terms."
+      },
+      {
+        "number": 4,
+        "title": "Release",
+        "description": "Escrow releases funds to seller after both parties confirm completion."
+      },
+      {
+        "number": 5,
+        "title": "Dispute",
+        "description": "If issues arise, Open OTC facilitates a dispute resolution workflow."
+      }
+    ],
+    "disputeResolution": {
+      "title": "Dispute Resolution",
+      "description": "If either party disputes the transaction, Open OTC will facilitate a resolution process. We review evidence from both parties and make a fair determination based on the agreed terms and documented communications."
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about trading safely with Open OTC",
+    "items": [
+      {
+        "question": "How does the escrow process work?",
+        "answer": "The buyer deposits funds into our escrow, the seller verifies the transaction, and upon mutual confirmation, the funds are released to the seller."
+      },
+      {
+        "question": "What if there is a dispute?",
+        "answer": "Open OTC facilitates dispute resolution by reviewing evidence from both parties and making a fair determination based on the agreed terms."
+      },
+      {
+        "question": "What are the fees?",
+        "answer": "Pricing is transparent and competitive. Our fees are disclosed upfront before any transaction, with no hidden costs or surprise charges."
+      },
+      {
+        "question": "Is my cryptocurrency secure?",
+        "answer": "Yes. We use industry-leading security practices and never hold the private keys to your assets. Funds are only released when conditions are met."
+      },
+      {
+        "question": "Can I verify the members in the community?",
+        "answer": "Yes. Our community-maintained scam database and verification system help you identify trusted traders and avoid bad actors."
+      },
+      {
+        "question": "How long does a transaction take?",
+        "answer": "Most transactions complete within 24 hours. Complex transactions may take longer based on mutual agreement and verification requirements."
+      }
+    ]
+  }
+}

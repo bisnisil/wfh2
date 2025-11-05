@@ -1,0 +1,23 @@
+{
+  "membership": {
+    "title": "Membership & Priority Escrow",
+    "subtitle": "Verified members subscribe for priority handling and lower fees",
+    "tiers": [
+      {
+        "name": "Basic",
+        "fee": "0.5%",
+        "description": "Standard escrow service per transaction"
+      },
+      {
+        "name": "Priority",
+        "fee": "0.25%",
+        "description": "Lower fees + monthly subscription for dedicated support"
+      },
+      {
+        "name": "Enterprise",
+        "fee": "Custom",
+        "description": "Custom pricing for high-volume traders"
+      }
+    ]
+  }
+}

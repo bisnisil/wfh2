@@ -1,0 +1,48 @@
+{
+  "home": {
+    "title": "Open OTC | Trusted Crypto Escrow & Community Verification",
+    "description": "Open OTC is a trust-friendly, community-driven crypto escrow platform presented by Airdrop WFH. Secure your OTC trades with transparent, community-backed escrow services.",
+    "keywords": "crypto escrow, trusted OTC, secure OTC transactions, community escrow, peer-to-peer crypto safety"
+  },
+  "about": {
+    "title": "About Open OTC",
+    "description": "Learn about Open OTC's mission to provide secure, transparent, and community-driven escrow services for peer-to-peer crypto trades."
+  },
+  "howItWorks": {
+    "title": "How Open OTC Works",
+    "description": "Discover the step-by-step escrow process that keeps both parties protected in peer-to-peer crypto transactions."
+  },
+  "escrow": {
+    "title": "Escrow Service",
+    "description": "Explore Open OTC's secure escrow service for transparent transaction handling."
+  },
+  "faq": {
+    "title": "FAQ - Open OTC",
+    "description": "Find answers to common questions about Open OTC's escrow service and dispute resolution."
+  },
+  "scamDatabase": {
+    "title": "Open OTC Scam Database - Verified Crypto Scam Reports",
+    "description": "A transparent, community-driven record of reported crypto scammers, wallets, and fraudulent activity. Managed by Open OTC and powered by Airdrop WFH.",
+    "keywords": "crypto scam report, blockchain scam list, wallet fraud alerts, trusted crypto escrow, scammer database",
+    "ogTitle": "Open OTC Scam Database - Verified Crypto Scam Reports",
+    "ogDescription": "A transparent, community-driven record of reported crypto scammers, wallets, and fraudulent activity. Managed by Open OTC and powered by Airdrop WFH.",
+    "ogImage": "/og-scamdb.png",
+    "twitterCard": "summary_large_image",
+    "creator": "Open OTC",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "canonical": "https://openotc.io/scam-database",
+    "robots": "index, follow"
+  },
+  "contact": {
+    "title": "Contact Open OTC",
+    "description": "Get in touch with our team for support, partnerships, or inquiries about our escrow service."
+  },
+  "terms": {
+    "title": "Terms & Disclaimer - Open OTC",
+    "description": "Review our terms of service and important risk disclosures for using Open OTC's escrow platform."
+  },
+  "openGraph": {
+    "image": "/og-image.png",
+    "type": "website"
+  }
+}

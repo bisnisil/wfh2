@@ -1,0 +1,28 @@
+{
+  "profiles": [
+    {
+      "name": "Bisnisil",
+      "description": "Experienced in peer-to-peer crypto transactions with 100+ successful trades. Expert in facilitating smooth OTC deals.",
+      "contactType": "telegram",
+      "contactLink": "https://t.me/bisnisil"
+    },
+    {
+      "name": "Clav",
+      "description": "Experienced in peer-to-peer crypto transactions with 100+ successful trades. Expert in facilitating smooth OTC deals.",
+      "contactType": "telegram",
+      "contactLink": "https://t.me/TigerClav"
+    },
+    {
+      "name": "0xJudas",
+      "description": "Experienced in peer-to-peer crypto transactions with 100+ successful trades. Expert in facilitating smooth OTC deals.",
+      "contactType": "telegram",
+      "contactLink": "https://t.me/Judas0x_"
+    },
+    {
+      "name": "Example Escrow Provider 2",
+      "description": "Specialized in large-value transactions. Committed to fair dispute resolution and transparent communication.",
+      "contactType": "email",
+      "contactLink": "escrow2@example.com"
+    }
+  ]
+}
